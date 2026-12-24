@@ -6,7 +6,7 @@
 
 **Published demo** · [Open the support case](https://agentguard-forge.vercel.app/scenarios/SC-01)
 
-The captions double as an English narration script. The local cut is silent. It uses the real production UI, with navigation waits removed and reading time added. Every event shown comes from one browser session. The public URL takes the place of a repository link until a judge-accessible repository exists.
+The captions double as an English narration script. The local cut is silent. It uses the real production UI, with navigation waits removed and reading time added. Every event shown comes from one browser session. The closing frame links to the demo and [source code](https://github.com/Wendy-Q-W/agentguard-forge).
 
 | Time | Action | Caption or narration |
 |---|---|---|
@@ -32,7 +32,7 @@ The captions double as an English narration script. The local cut is silent. It 
 | 02:27–02:31 | Download JSON and show the confirmation. | The downloaded JSON passed a fresh server check. |
 | 02:31–02:35 | Expand the redacted preview. | The preview preserves the fixture source and redacted evidence. |
 | 02:35–02:40 | Return to the paired summary. | One proposal list. Two policies. A finding you can trace to the exact event. |
-| 02:40–02:45 | End on the tool-by-tool comparison and public URL. | Try SC-01 and download your own evidence. agentguard-forge.vercel.app |
+| 02:40–02:45 | End on the tool decisions with both links visible. | Try SC-01 at agentguard-forge.vercel.app. Review the code at github.com/Wendy-Q-W/agentguard-forge |
 
 ## Recording and publication checks
 

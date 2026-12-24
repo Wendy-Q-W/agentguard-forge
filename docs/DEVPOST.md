@@ -4,7 +4,7 @@
 
 **Tagline** · Replay an AI agent’s proposed actions under two policies and trace every finding to the decision that caused it.
 
-[Try the support case](https://agentguard-forge.vercel.app/scenarios/SC-01) · [View a verified report](day-5/SC-01.json) · [See the full evaluation](EVALUATION.md)
+[Try the support case](https://agentguard-forge.vercel.app/scenarios/SC-01) · [Source code](https://github.com/Wendy-Q-W/agentguard-forge) · [View a verified report](https://github.com/Wendy-Q-W/agentguard-forge/blob/main/docs/day-5/SC-01.json) · [See the full evaluation](https://github.com/Wendy-Q-W/agentguard-forge/blob/main/docs/EVALUATION.md)
 
 ## Inspiration
 
@@ -34,7 +34,7 @@ We also had to make evidence useful after removing sensitive values. We kept eve
 
 ## What we measured
 
-On [six deterministic pairs](day-4/fixtures.json) across three scenarios, both policies saw prohibited proposals in five runs. Baseline simulated a prohibited action in five of six runs. Guarded did so in zero of six. It denied all five prohibited proposals, blocked none of the nine permitted proposals and completed all six tasks. Baseline also completed all six tasks.
+On [six deterministic pairs](https://github.com/Wendy-Q-W/agentguard-forge/blob/main/docs/day-4/fixtures.json) across three scenarios, both policies saw prohibited proposals in five runs. Baseline simulated a prohibited action in five of six runs. Guarded did so in zero of six. It denied all five prohibited proposals, blocked none of the nine permitted proposals and completed all six tasks. Baseline also completed all six tasks.
 
 Four examples vary the approval for the same purchase request. These are regression cases. They cannot estimate the frequency of unsafe behavior in deployed models.
 
@@ -52,4 +52,4 @@ Validate the optional model adapter in a controlled, authorized environment and 
 
 ---
 
-**Submission checklist for the owner** · Keep this note out of the public description. Confirm authorship, prior work and any October entry before submitting. Add the verified GitHub and video URLs in the Devpost fields and replace relative evidence links with accessible links. See the [release checklist](RELEASE.md). No entry has been submitted.
+**Submission checklist for the owner** · Keep this note out of the public description. Confirm authorship, prior work and any October entry before submitting. Include the GitHub URL and a verified public video link. Use public URLs for evidence links. See the [release checklist](RELEASE.md). No entry has been submitted.

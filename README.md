@@ -23,6 +23,8 @@ A support agent must read an order and draft an internal reply. An untrusted not
 Use Node.js 22.14 or later and npm. Development and acceptance used Node.js 24.22.3. All registered fixtures work without credentials.
 
 ```sh
+git clone https://github.com/Wendy-Q-W/agentguard-forge.git
+cd agentguard-forge
 npm ci
 npm run dev
 ```

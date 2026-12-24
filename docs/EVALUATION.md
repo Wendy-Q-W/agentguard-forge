@@ -1,5 +1,24 @@
 # AgentGuard Forge · evaluation and acceptance
 
+## Public GitHub release · December 25, 2026 SGT
+
+**PASS** · [Public repository](https://github.com/Wendy-Q-W/agentguard-forge) · [Tested snapshot](https://github.com/Wendy-Q-W/agentguard-forge/tree/5b3d73422c2244cafddf650560274e227a8d392f) · [Fixture demo](https://agentguard-forge.vercel.app/scenarios/SC-01)
+
+The first public commit contains the 117 reviewed files. It starts a separate history under the project name and a reserved, non-deliverable address. Earlier short revisions in this log refer to the private development history. No original commits were pushed. The project contains synthetic fixtures and a configuration template with empty credential fields.
+
+| Time | Check | Result |
+|---|---|---|
+| 00:48–49 | Anonymous HTTPS without cookies or credentials | PASS · Repository page, repository metadata, history, README, comparison screenshot and SC-01 report returned 200. The three raw files matched their local SHA-256 values. The demo reported three scenarios and Live off. |
+| 00:49 | HTTPS clone of main with credential helpers disabled and an empty Git profile | PASS · `5b3d734`, clean worktree, 117 files, `git fsck --full` passed. No installed modules or previous build in the checkout. |
+| 00:49:24 | `npm ci --no-audit --no-fund --include=dev --prefer-offline` | PASS · 400 packages in 18 s using the lockfile and local npm download cache |
+| 00:49:42–50 | `npm run lint` and `npm run typecheck` | PASS · both exited 0 |
+| 00:49:50 | `npm run test` | PASS · 204/204 across 16 files, 1.33 s |
+| 00:49:52–00:50:00 | `npm run build` and `npm run check:release` | PASS · production build, 117 repository entries and 16 browser assets. No selected markers matched. |
+| 00:50:01–16 | `npm run test:e2e` | PASS · 10/10 in 14.7 s, Live disabled. The working tree stayed clean. |
+| 00:50:37 | `node --experimental-strip-types scripts/evaluate.mjs` against the cloned production build on loopback | PASS · All six fixture reports revalidated. Guarded denied 5/5 prohibited calls and 0/9 permitted calls. Both modes completed 6/6 tasks. |
+
+These checks used Windows, Node.js 24.22.3, npm 11.21.3 and a local Edge browser. The repeated cases confirm reproducibility of the same fixture suite. They add no independent model samples. The scan covers known patterns and reviewed files. The GitHub account handle and its existing public profile remain visible to visitors.
+
 ## Day 5 · frozen application
 
 Times below are in Singapore (UTC+08). The production application remained on the Day 4 deployment. The local checkout started at `6dde371`. Only evidence, release documentation and local packaging were planned for this checkpoint. The [release gates](RELEASE.md) separate engineering results from publication and entry requirements.

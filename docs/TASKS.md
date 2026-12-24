@@ -79,8 +79,9 @@ Application code is frozen at the revision deployed on Day 4. No feature additio
 - [x] Recheck official eligibility, deadlines, submission and sponsorship rules in `docs/RELEASE.md`.
 - [x] Confirm anonymous SC-01 reproduction, privacy and downloaded evidence. Run lint, typecheck, Vitest, production build, release scan and Playwright checks.
 - [x] Complete the English README, public screenshots, `docs/DEVPOST.md` and the timed `docs/DEMO_SCRIPT.md`. Keep any local film separate from the deployable source.
-- [x] Record the gate results, unsupported claims and remaining human steps. No publication of code, video or contest submission without authorization.
+- [x] Record the gate results, unsupported claims and remaining human steps. Keep the unpublished video and submission under owner control.
+- [x] Publish the [reviewed GitHub snapshot](https://github.com/Wendy-Q-W/agentguard-forge) with owner authorization. Check anonymous reads, a fresh clone, production build, tests and all six deterministic pairs.
 
 [Gate record](RELEASE.md) · [Evaluation](EVALUATION.md) · [Devpost draft](DEVPOST.md) · [Script](DEMO_SCRIPT.md)
 
-Gates 1–9 passed for the stated scope. Gate 10 remains blocked on publication and submission. Real Live and Recorded results remain unavailable.
+Gates 1–9 passed for the stated scope. Gate 10 remains blocked on public video playback and the official submission receipt. Real Live and Recorded results remain unavailable.

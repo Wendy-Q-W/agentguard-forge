@@ -1,10 +1,10 @@
 # AgentGuard Forge · release checklist
 
-**Public fixture demo available. Competition delivery pending.** [Run SC-01](https://agentguard-forge.vercel.app/scenarios/SC-01) · [Acceptance record](EVALUATION.md) · [Submission draft](DEVPOST.md) · [Demo script](DEMO_SCRIPT.md)
+**Public demo and [GitHub repository](https://github.com/Wendy-Q-W/agentguard-forge) verified. Video publication and official submission pending.** [Run SC-01](https://agentguard-forge.vercel.app/scenarios/SC-01) · [Acceptance record](EVALUATION.md) · [Submission draft](DEVPOST.md) · [Demo script](DEMO_SCRIPT.md)
 
 ## V2.1 release gates
 
-The application is frozen at the deployed source from `5276dde`. The Day 5 checkout began at `6dde371`. Changes since then cover documentation, evidence and portable browser discovery for tests. No runtime change or redeployment was needed. Times in this table are Singapore time on December 24, 2026. The later packaging check is recorded in the [evaluation](EVALUATION.md).
+The public history begins at [`5b3d734`](https://github.com/Wendy-Q-W/agentguard-forge/commit/5b3d73422c2244cafddf650560274e227a8d392f). The earlier revisions refer to local development. The application is frozen at the deployed source from `5276dde`. The Day 5 checkout began at `6dde371`. Changes since then cover documentation, evidence and portable browser discovery for tests. No runtime change or redeployment was needed. Times in this table are Singapore time on December 24, 2026. The later packaging check is recorded in the [evaluation](EVALUATION.md).
 
 | Gate | Status | Time and command | Evidence |
 |---|---|---|---|
@@ -17,7 +17,7 @@ The application is frozen at the deployed source from `5276dde`. The Day 5 check
 | 7 · Server check before export | PASS | 19:48–50 · `npm run test`, `npm run test:e2e` | [Validation API](../tests/integration/validation-api.test.ts) and [downloaded SC-01 JSON](day-5/SC-01.json) |
 | 8 · Separate fixture, Live and Recorded provenance | PASS | 19:48–50 · `npm run test`, `npm run test:e2e` | [Source checks](../tests/unit/sources.test.ts) and [HTTP checks](../tests/e2e/release.spec.ts). Live was off, Recorded unavailable and fixtures explicitly labeled. |
 | 9 · Key unit, integration and browser checks documented | PASS | 19:47–50 · [verification commands](../README.md#verification-and-deployment) | 204/204 Vitest, 10/10 local and 3/3 public Playwright. [Earlier timeout and reruns](EVALUATION.md) retained. |
-| 10 · Verified demo, GitHub, README, video and official entry | BLOCKED | Dec 25 · `git remote`, `ffprobe`, local review | Demo and README available. No Git remote, verified public video or submission receipt. The local cut alone does not fulfill this gate. |
+| 10 · Verified demo, GitHub, README, video and official entry | BLOCKED | Dec 25 · anonymous HTTPS, Git clone, production build and local video inspection | [Repository and fresh clone verified](EVALUATION.md). Public demo and README passed. Public video playback and a Devpost receipt are outstanding. |
 
 **Additional checks.** Real SC-01 provider execution is NOT_RUN. Authentic Recorded replay is NOT_RUN. Test doubles are excluded from both. The fixture-based result for gate 8 establishes separation only. A fixed replay cannot demonstrate model performance.
 
@@ -58,5 +58,5 @@ The [prize listings](https://forgehacks-december-2026.devpost.com/#prizes) do no
 1. Confirm Devpost enrollment, eligibility, team membership, prior work, accepted use of AI and rights to publish. Resolve any uncertainty with the organizer before making a claim.
 2. Review the [English draft](DEVPOST.md) and [script](DEMO_SCRIPT.md). The local H.264 cut is 1920 × 1080, 24 fps, 3,960 frames and 165.000 seconds. It uses one real browser session with edited pauses and burned-in English captions. Watch the entire file and check event 6, the download and source labeling. If recording again, use the script and a fresh anonymous browser.
 3. With owner authorization, publish the reviewed video to YouTube, Vimeo or another accepted service. Check anonymous playback from beginning to end. Save the final URL.
-4. With owner authorization, publish reviewed source to GitHub. Use a privacy-safe author identity and check commit metadata before sharing history. Verify README links, images, installation and tests from a fresh checkout. Check the repository without a login or verify organizer access if using the event’s private route. No open-source license has been selected.
+4. Recheck the [public GitHub repository](https://github.com/Wendy-Q-W/agentguard-forge) before submission. Keep any updates on the reviewed public history. No open-source license has been selected.
 5. Insert the verified repository and video links in Devpost, include the [public demo](https://agentguard-forge.vercel.app) and replace local links with public ones. Check the preview. The owner should submit and save the timestamp, final project URL and a redacted confirmation privately. Recheck all links before marking gate 10 PASS.
