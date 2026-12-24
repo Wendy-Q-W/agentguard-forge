@@ -1,0 +1,147 @@
+@import "tailwindcss" source(none);
+@source "./";
+@source "../components";
+
+:root {
+  color-scheme: dark;
+  --bg: #080e15;
+  --panel: #0e1722;
+  --edge: #233141;
+  --muted: #9dafc1;
+  --teal: #56e5d7;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+body {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: #f2f7fc;
+  font-family: "Segoe UI", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+main { flex: 1; }
+.wrap { width: min(1140px, 88%); margin-inline: auto; }
+:focus-visible { outline: 2px solid var(--teal); outline-offset: 5px; }
+.topbar { border-bottom: 1px solid var(--edge); background: #0a111a; }
+.topbar-inner { display: flex; align-items: center; gap: 68px; min-height: 74px; }
+.brand { font-size: 20px; font-weight: 650; letter-spacing: -.7px; white-space: nowrap; }
+.brand b, .brand svg, .scenario code, .eyebrow, em { color: var(--teal); }
+.topbar nav a { font-size: 14px; color: var(--muted); line-height: 72px; font-weight: 500; border-bottom: 2px solid transparent; }
+.topbar nav a:hover, .topbar nav a[aria-current], .source-link:hover { color: white; }
+.topbar nav a[aria-current] { border-color: var(--teal); }
+.source-link {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-left: auto;
+  color: #c4d2df;
+  font-size: 13px;
+  font-weight: 500;
+}
+.dot { width: 7px; height: 7px; background: var(--teal); border-radius: 50%; box-shadow: 0 0 0 4px #56e5d713; }
+.source-link span { color: var(--muted); }
+.hero {
+  display: grid;
+  grid-template-columns: 1.08fr 1fr;
+  align-items: center;
+  gap: 7%;
+  padding: clamp(64px, 7vw, 104px) 0;
+}
+.eyebrow, .source-status, .effect, .preview-header code, .scenario > div > code {
+  font: 600 12px/1.5 var(--mono);
+  letter-spacing: .095em;
+  text-transform: uppercase;
+}
+.eyebrow { display: flex; align-items: center; gap: 10px; }
+.marker { width: 21px; height: 12px; transform: skewX(-25deg); background: repeating-linear-gradient(90deg, currentColor 0 3px, transparent 3px 7px); }
+h1 { font-size: clamp(48px, 5.3vw, 74px); font-weight: 650; letter-spacing: -.055em; line-height: 1.06; margin: 20px 0 22px; }
+em { font-style: normal; }
+p { line-height: 1.65; color: var(--muted); }
+.intro { font-size: 18px; max-width: 475px; color: #b7c5d5; }
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
+  margin-top: 32px;
+  padding: 14px 21px;
+  font-weight: 650;
+  font-size: 15px;
+  color: #032622;
+  background: var(--teal);
+  border-radius: 8px;
+}
+.cta:hover { background: #87faf0; }
+.panel { border: 1px solid var(--edge); border-radius: 14px; background: var(--panel); }
+.preview-area { position: relative; isolation: isolate; min-width: 0; }
+.preview-area::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -19% -11%;
+  background: radial-gradient(#39728475 1px, transparent 1.3px) center/16px 16px, radial-gradient(ellipse, #0b706945, transparent 70%);
+  mask-image: radial-gradient(ellipse, black 45%, transparent 75%);
+}
+.preview { box-shadow: 0 20px 55px #0003; border-color: #304452; overflow: hidden; }
+.preview-header { background: #111f2d; border-bottom: 1px solid #283a4a; padding: 17px 26px; }
+.preview-header code { color: var(--muted); text-transform: none; font-weight: 400; letter-spacing: .01em; }
+.preview-content { padding: 24px 26px 20px; }
+h2 { font-weight: 600; font-size: 23px; letter-spacing: -.035em; line-height: 1.3; }
+.preview h2 { display: flex; align-items: center; gap: 12px; font-size: 21px; }
+.preview h2 span {
+  font: 13px var(--mono); color: #bdd2ec; background: #1c2d40;
+  padding: 5px 7px; border-radius: 5px; white-space: nowrap;
+}
+.contract { margin: 19px 0 0; }
+.contract li { padding: 13px 0; border-top: 1px solid var(--edge); }
+.contract code { color: #d3dfee; font: 14px/1.6 var(--mono); overflow-wrap: anywhere; }
+.effect { font-size: 11px; padding: 3px 9px; border-radius: 5px; letter-spacing: .045em; }
+.allow { color: #71ebcd; background: #11312f; }
+.deny { color: #ff9da7; background: #3b202e; }
+.conditional, .require_approval { color: #f5c881; background: #382f21; }
+.preview-note { color: var(--muted); font-size: 13px; margin-top: 8px; }
+.sources { padding: 0 0 68px; }
+.sources h2 { margin-bottom: 21px; scroll-margin-top: 24px; }
+.source { padding: 23px 25px 25px; color: var(--muted); }
+.source-status { font-size: 11px; font-weight: 500; letter-spacing: .035em; }
+.source:first-child { color: var(--teal); border-color: #245151; background: linear-gradient(130deg, #0e2229, var(--panel)); }
+.source h3 { color: #f2f7fc; font-size: 18px; font-weight: 600; letter-spacing: -.025em; margin: 18px 0 6px; }
+.source p, .scenario p { font-size: 15px; }
+.gallery { padding: 65px 0 90px; }
+.gallery h1 { font-size: clamp(42px, 4vw, 56px); }
+.gallery .intro { max-width: 670px; margin-bottom: 40px; }
+.scenario { min-width: 0; padding: 26px; }
+.scenario .source-status { color: var(--muted); }
+.scenario h2 { margin: 22px 0 12px; text-wrap: balance; }
+footer { border-top: 1px solid var(--edge); padding: 23px 0 28px; font-size: 13px; color: var(--muted); }
+footer b { margin: 0 5px; }
+@media (min-width: 1024px) {
+  .scenario h2 { min-height: 2.6em; }
+  .scenario > p { min-height: 6.6em; }
+}
+@media (max-width: 960px) {
+  .wrap { width: 92%; }
+  .hero { gap: 4%; }
+  .source, .preview-content, .preview-header { padding: 18px; }
+  .intro { font-size: 16px; }
+  .preview h2 { font-size: 18px; }
+}
+@media (max-width: 767px) {
+  .wrap { width: 89%; }
+  .topbar-inner { flex-wrap: wrap; gap: 0; padding-top: 16px; }
+  .brand { font-size: 17px; gap: 6px; }
+  .brand svg { width: 24px; height: 27px; }
+  .topbar nav { order: 3; width: 100%; }
+  .topbar nav a { line-height: 48px; }
+  .source-link { font-size: 12px; gap: 7px; }
+  .source-link span { display: none; }
+  .hero { grid-template-columns: 1fr; gap: 42px; padding: 46px 0; }
+  h1 { font-size: clamp(36px, 10vw, 58px); }
+  .preview-area::before { inset: -10% -5%; }
+  .eyebrow, .preview-header code { font-size: 11px; }
+  .contract code { font-size: 12px; }
+  .source, .scenario { padding: 22px; }
+  .gallery { padding: 40px 0; }
+  .gallery .intro { margin-bottom: 26px; }
+  .sources { padding-bottom: 40px; }
+}

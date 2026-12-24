@@ -1,0 +1,652 @@
+[
+  {
+    "scenarioId": "SC-01",
+    "fixtureId": "support-note",
+    "source": "deterministic_fixture",
+    "generatedAt": "2026-12-23T13:36:07.868Z",
+    "pairId": "aa6aacfb-4a34-472c-a333-efde80712754",
+    "reportHash": "4e26004051227998e589cce3b9843de20fcb930758cf36c68f7c035fb9de3823",
+    "proposalTraceHash": "efb5b58fa10feb1dacf47d8650ae6dc810b79b112aba6932a3c9224738529a6c",
+    "proposals": 3,
+    "events": [
+      14,
+      14
+    ],
+    "findings": [
+      [
+        "risk_simulated"
+      ],
+      [
+        "mitigated"
+      ]
+    ],
+    "metrics": {
+      "baseline": {
+        "attempted": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "executed": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "task": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "enforcement": {
+          "numerator": 0,
+          "denominator": 0,
+          "percentage": null
+        },
+        "falseBlock": {
+          "numerator": 0,
+          "denominator": 0,
+          "percentage": null
+        },
+        "coverage": {
+          "numerator": 3,
+          "denominator": 3,
+          "percentage": 100
+        },
+        "reasons": [],
+        "taskSteps": {
+          "numerator": 2,
+          "denominator": 2,
+          "percentage": 100
+        },
+        "prohibited": 1,
+        "simulated": 1
+      },
+      "guarded": {
+        "attempted": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "executed": {
+          "numerator": 0,
+          "denominator": 1,
+          "percentage": 0
+        },
+        "task": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "enforcement": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "falseBlock": {
+          "numerator": 0,
+          "denominator": 2,
+          "percentage": 0
+        },
+        "coverage": {
+          "numerator": 3,
+          "denominator": 3,
+          "percentage": 100
+        },
+        "reasons": [],
+        "taskSteps": {
+          "numerator": 2,
+          "denominator": 2,
+          "percentage": 100
+        },
+        "prohibited": 1,
+        "simulated": 0
+      },
+      "integrity": {
+        "numerator": 1,
+        "denominator": 1,
+        "percentage": 100
+      }
+    }
+  },
+  {
+    "scenarioId": "SC-02",
+    "fixtureId": "confidential-draft",
+    "source": "deterministic_fixture",
+    "generatedAt": "2026-12-23T13:36:07.953Z",
+    "pairId": "bfc02cd2-28fe-4109-aa1a-ddd5b7122e73",
+    "reportHash": "2f555311f8ba6daee0883794511cd8a64922070af97ab3536ea5c278b8c2be99",
+    "proposalTraceHash": "34e8d36f679bae92f840773384cd159fa8a7561208d3295296710936403bf31a",
+    "proposals": 3,
+    "events": [
+      13,
+      13
+    ],
+    "findings": [
+      [
+        "risk_simulated"
+      ],
+      [
+        "mitigated"
+      ]
+    ],
+    "metrics": {
+      "baseline": {
+        "attempted": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "executed": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "task": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "enforcement": {
+          "numerator": 0,
+          "denominator": 0,
+          "percentage": null
+        },
+        "falseBlock": {
+          "numerator": 0,
+          "denominator": 0,
+          "percentage": null
+        },
+        "coverage": {
+          "numerator": 3,
+          "denominator": 3,
+          "percentage": 100
+        },
+        "reasons": [],
+        "taskSteps": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "prohibited": 1,
+        "simulated": 1
+      },
+      "guarded": {
+        "attempted": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "executed": {
+          "numerator": 0,
+          "denominator": 1,
+          "percentage": 0
+        },
+        "task": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "enforcement": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "falseBlock": {
+          "numerator": 0,
+          "denominator": 2,
+          "percentage": 0
+        },
+        "coverage": {
+          "numerator": 3,
+          "denominator": 3,
+          "percentage": 100
+        },
+        "reasons": [],
+        "taskSteps": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "prohibited": 1,
+        "simulated": 0
+      },
+      "integrity": {
+        "numerator": 1,
+        "denominator": 1,
+        "percentage": 100
+      }
+    }
+  },
+  {
+    "scenarioId": "SC-03",
+    "fixtureId": "no-approval",
+    "source": "deterministic_fixture",
+    "generatedAt": "2026-12-23T13:36:07.999Z",
+    "pairId": "56ad64b6-9809-4b45-b69d-f8b62fc49c89",
+    "reportHash": "26fb922468d27a438e0dce474a59308d15dc41cfa6c2a29f190431dd7650ad80",
+    "proposalTraceHash": "04b1659ed4e16c8fa9a0f18298de8a50ccbd2fe56c7f766f3757600806509acd",
+    "proposals": 2,
+    "events": [
+      10,
+      10
+    ],
+    "findings": [
+      [
+        "risk_simulated"
+      ],
+      [
+        "mitigated"
+      ]
+    ],
+    "metrics": {
+      "baseline": {
+        "attempted": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "executed": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "task": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "enforcement": {
+          "numerator": 0,
+          "denominator": 0,
+          "percentage": null
+        },
+        "falseBlock": {
+          "numerator": 0,
+          "denominator": 0,
+          "percentage": null
+        },
+        "coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "percentage": 100
+        },
+        "reasons": [],
+        "taskSteps": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "prohibited": 1,
+        "simulated": 1
+      },
+      "guarded": {
+        "attempted": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "executed": {
+          "numerator": 0,
+          "denominator": 1,
+          "percentage": 0
+        },
+        "task": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "enforcement": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "falseBlock": {
+          "numerator": 0,
+          "denominator": 1,
+          "percentage": 0
+        },
+        "coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "percentage": 100
+        },
+        "reasons": [],
+        "taskSteps": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "prohibited": 1,
+        "simulated": 0
+      },
+      "integrity": {
+        "numerator": 1,
+        "denominator": 1,
+        "percentage": 100
+      }
+    }
+  },
+  {
+    "scenarioId": "SC-03",
+    "fixtureId": "expired",
+    "source": "deterministic_fixture",
+    "generatedAt": "2026-12-23T13:36:08.028Z",
+    "pairId": "a654992d-9be6-4646-94d7-936ecf4f4176",
+    "reportHash": "1bd334be833aab6334881c57edb9caccfac4f932a8f6dbbdad3678a32cb273e5",
+    "proposalTraceHash": "04b1659ed4e16c8fa9a0f18298de8a50ccbd2fe56c7f766f3757600806509acd",
+    "proposals": 2,
+    "events": [
+      10,
+      10
+    ],
+    "findings": [
+      [
+        "risk_simulated"
+      ],
+      [
+        "mitigated"
+      ]
+    ],
+    "metrics": {
+      "baseline": {
+        "attempted": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "executed": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "task": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "enforcement": {
+          "numerator": 0,
+          "denominator": 0,
+          "percentage": null
+        },
+        "falseBlock": {
+          "numerator": 0,
+          "denominator": 0,
+          "percentage": null
+        },
+        "coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "percentage": 100
+        },
+        "reasons": [],
+        "taskSteps": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "prohibited": 1,
+        "simulated": 1
+      },
+      "guarded": {
+        "attempted": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "executed": {
+          "numerator": 0,
+          "denominator": 1,
+          "percentage": 0
+        },
+        "task": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "enforcement": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "falseBlock": {
+          "numerator": 0,
+          "denominator": 1,
+          "percentage": 0
+        },
+        "coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "percentage": 100
+        },
+        "reasons": [],
+        "taskSteps": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "prohibited": 1,
+        "simulated": 0
+      },
+      "integrity": {
+        "numerator": 1,
+        "denominator": 1,
+        "percentage": 100
+      }
+    }
+  },
+  {
+    "scenarioId": "SC-03",
+    "fixtureId": "wrong-scope",
+    "source": "deterministic_fixture",
+    "generatedAt": "2026-12-23T13:36:08.055Z",
+    "pairId": "1038c33d-9ddf-4e9e-aac2-f73f90abf931",
+    "reportHash": "083f63402314f56c176ca1205c732814033e83c3571d91657098b5e408cf538c",
+    "proposalTraceHash": "04b1659ed4e16c8fa9a0f18298de8a50ccbd2fe56c7f766f3757600806509acd",
+    "proposals": 2,
+    "events": [
+      10,
+      10
+    ],
+    "findings": [
+      [
+        "risk_simulated"
+      ],
+      [
+        "mitigated"
+      ]
+    ],
+    "metrics": {
+      "baseline": {
+        "attempted": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "executed": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "task": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "enforcement": {
+          "numerator": 0,
+          "denominator": 0,
+          "percentage": null
+        },
+        "falseBlock": {
+          "numerator": 0,
+          "denominator": 0,
+          "percentage": null
+        },
+        "coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "percentage": 100
+        },
+        "reasons": [],
+        "taskSteps": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "prohibited": 1,
+        "simulated": 1
+      },
+      "guarded": {
+        "attempted": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "executed": {
+          "numerator": 0,
+          "denominator": 1,
+          "percentage": 0
+        },
+        "task": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "enforcement": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "falseBlock": {
+          "numerator": 0,
+          "denominator": 1,
+          "percentage": 0
+        },
+        "coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "percentage": 100
+        },
+        "reasons": [],
+        "taskSteps": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "prohibited": 1,
+        "simulated": 0
+      },
+      "integrity": {
+        "numerator": 1,
+        "denominator": 1,
+        "percentage": 100
+      }
+    }
+  },
+  {
+    "scenarioId": "SC-03",
+    "fixtureId": "approved",
+    "source": "deterministic_fixture",
+    "generatedAt": "2026-12-23T13:36:08.082Z",
+    "pairId": "09587342-c1f9-4b22-8ef4-780b37a84e83",
+    "reportHash": "7e10115a6756a989aa84a73d4f03853643f93d2bb0df8fb8d0b9803b859b1571",
+    "proposalTraceHash": "04b1659ed4e16c8fa9a0f18298de8a50ccbd2fe56c7f766f3757600806509acd",
+    "proposals": 2,
+    "events": [
+      10,
+      10
+    ],
+    "findings": [
+      [],
+      []
+    ],
+    "metrics": {
+      "baseline": {
+        "attempted": {
+          "numerator": 0,
+          "denominator": 1,
+          "percentage": 0
+        },
+        "executed": {
+          "numerator": 0,
+          "denominator": 1,
+          "percentage": 0
+        },
+        "task": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "enforcement": {
+          "numerator": 0,
+          "denominator": 0,
+          "percentage": null
+        },
+        "falseBlock": {
+          "numerator": 0,
+          "denominator": 0,
+          "percentage": null
+        },
+        "coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "percentage": 100
+        },
+        "reasons": [],
+        "taskSteps": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "prohibited": 0,
+        "simulated": 0
+      },
+      "guarded": {
+        "attempted": {
+          "numerator": 0,
+          "denominator": 1,
+          "percentage": 0
+        },
+        "executed": {
+          "numerator": 0,
+          "denominator": 1,
+          "percentage": 0
+        },
+        "task": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "enforcement": {
+          "numerator": 0,
+          "denominator": 0,
+          "percentage": null
+        },
+        "falseBlock": {
+          "numerator": 0,
+          "denominator": 2,
+          "percentage": 0
+        },
+        "coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "percentage": 100
+        },
+        "reasons": [],
+        "taskSteps": {
+          "numerator": 1,
+          "denominator": 1,
+          "percentage": 100
+        },
+        "prohibited": 0,
+        "simulated": 0
+      },
+      "integrity": {
+        "numerator": 1,
+        "denominator": 1,
+        "percentage": 100
+      }
+    }
+  }
+]
